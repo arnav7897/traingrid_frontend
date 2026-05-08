@@ -1,0 +1,14 @@
+html {
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+body,
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
